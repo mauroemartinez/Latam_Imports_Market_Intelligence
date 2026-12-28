@@ -98,7 +98,7 @@ Softrade exports one Excel workbook per query (country, report and period of up 
 3. Set types with the `en-US` culture (the CSVs use a decimal point and ISO dates).
 4. Drop the sub-item lines Softrade repeats with no value and no weight.
 5. Cut the tariff code to its 6-digit HS subheading, the level the ten national nomenclatures share.
-6. Normalize importers and customs offices, and map 61 spellings of the transport mode and 345 spellings of the country of origin to one name each, with direct record lookups instead of merges.
+6. Normalize importers and customs offices, and map 61 spellings of the transport mode and 344 spellings of the country of origin to one name each, with direct record lookups instead of merges.
 7. Key importers and customs offices by country, because the same name can exist in two markets.
 
 The layouts change between countries and, in Panama and Peru, between years. Instead of one branch per country, a mapping table says which source column feeds each field:
@@ -126,8 +126,8 @@ Absorbing a new layout, or adding a country, means adding rows to `column_map.cs
 | Value by destination and by year | Equal in pandas and in the model, to the cent |
 | Importers above USD 50,000, by destination | 1,234 in both, with the same split by country |
 | Rows | 132,286 source lines, 128,120 loaded after dropping empty sub-item lines |
-| Countries of origin | 345 spellings mapped to 90 countries, none left unmapped |
-| Transport mode | 61 spellings mapped to 9 names; 5.4% of the value has no mode in the source |
+| Country-of-origin normalization | 344 spellings mapped to 222 names. 90 countries appear in the data, none left unmapped |
+| Transport-mode normalization | 61 spellings mapped to 9 names; 5.4% of the value has no mode in the source |
 | Importer identified | 96.2% of the value |
 
 ## 🏗️ Data Model
