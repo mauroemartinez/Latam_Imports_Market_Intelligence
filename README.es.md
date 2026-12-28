@@ -98,7 +98,7 @@ Softrade exporta un Excel por consulta (país, reporte y período de hasta 12 me
 3. Asignar tipos con la cultura `en-US` (los CSV usan punto decimal y fechas ISO).
 4. Descartar las líneas de subítem que Softrade repite sin valor ni peso.
 5. Cortar la posición arancelaria a los 6 dígitos del Sistema Armonizado, el nivel que comparten las diez nomenclaturas nacionales.
-6. Normalizar importadores y aduanas, y llevar 61 formas de escribir el medio de transporte y 345 formas de escribir el país de origen a un nombre único, con búsquedas directas en registros en lugar de combinaciones.
+6. Normalizar importadores y aduanas, y llevar 61 formas de escribir el medio de transporte y 344 formas de escribir el país de origen a un nombre único, con búsquedas directas en registros en lugar de combinaciones.
 7. Armar las claves de importadores y aduanas por país, porque el mismo nombre puede existir en dos mercados.
 
 Los formatos cambian entre países y, en Panamá y Perú, entre años. En lugar de una rama por país, una tabla de mapeo dice qué columna de la fuente alimenta cada campo:
@@ -126,8 +126,8 @@ Sumar un formato nuevo, o un país, es agregar filas a `column_map.csv`, no toca
 | Valor por destino y por año | Igual en pandas y en el modelo, al centavo |
 | Importadores con más de USD 50.000, por destino | 1.234 en los dos, con la misma apertura por país |
 | Filas | 132.286 líneas de origen, 128.120 cargadas al descartar los subítems vacíos |
-| Países de origen | 345 formas de escribirlos llevadas a 90 países, ninguna sin mapear |
-| Medio de transporte | 61 formas llevadas a 9 nombres; el 5,4 % del valor no trae medio en la fuente |
+| Normalización de países de origen | 344 formas de escribirlos llevadas a 222 nombres. En los datos aparecen 90 países, ninguno sin mapear |
+| Normalización del medio de transporte | 61 formas llevadas a 9 nombres; el 5,4 % del valor no trae medio en la fuente |
 | Importador identificado | 96,2 % del valor |
 
 ## 🏗️ Modelo de datos
