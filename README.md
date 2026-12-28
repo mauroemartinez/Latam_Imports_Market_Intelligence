@@ -126,8 +126,8 @@ Absorbing a new layout, or adding a country, means adding rows to `column_map.cs
 | Value by destination and by year | Equal in pandas and in the model, to the cent |
 | Importers above USD 50,000, by destination | 1,234 in both, with the same split by country |
 | Rows | 132,286 source lines, 128,120 loaded after dropping empty sub-item lines |
-| Country-of-origin normalization | 344 spellings mapped to 222 names. 90 countries appear in the data, none left unmapped |
-| Transport-mode normalization | 61 spellings mapped to 9 names; 5.4% of the value has no mode in the source |
+| Countries of origin | 344 spellings normalized to 222 names. 90 countries appear in the data, none left unmapped |
+| Transport mode | 61 spellings mapped to 9 names; 5.4% of the value has no mode in the source |
 | Importer identified | 96.2% of the value |
 
 ## 🏗️ Data Model
